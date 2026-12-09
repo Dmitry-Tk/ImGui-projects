@@ -1,0 +1,20 @@
+# 1. Игнорировать абсолютно всё внутри папки по умолчанию
+/*
+
+# 2. Разрешить .gitignore и родительские каталоги первого уровня
+!.gitignore
+!/demo_ImGui_ImPlot/
+!/demo_ImGui_ImPlot3D/
+!/demo_ImGui_ImPlot_ImPlot3D/
+!/TD2D-GL/
+
+# 3. Исключить папки сборки и кэш на любом уровне вложенности
+**/build/
+**/build-*/
+**/Debug/
+**/Release/
+**/managed_components/
+**/dependencies.lock
+**/sdkconfig.old
+**/.cache/
+**/compile_commands.json
