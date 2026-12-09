@@ -7,6 +7,8 @@
 !/demo_ImGui_ImPlot3D/
 !/demo_ImGui_ImPlot_ImPlot3D/
 !/TD2D-GL/
+!/template_ImGui_ImPlot_prj/
+
 
 # 3. Исключить папки сборки и кэш на любом уровне вложенности
 **/build/
